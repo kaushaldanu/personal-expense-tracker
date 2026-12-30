@@ -1,0 +1,24 @@
+[
+    {
+        "category": "food",
+        "Amount": 2000
+    },
+    {
+        "category": "gym",
+        "Amount": 500
+    },
+    {
+        "category": "food",
+        "Amount": 300
+    },
+    {
+        "category": "clothes",
+        "Amount": 3000
+    },
+    {
+        "category": "gym",
+        "Amount": 1300,
+        "Date": "2026-12-30",
+        "Time": "22:05:41"
+    }
+]
